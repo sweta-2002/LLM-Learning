@@ -1,0 +1,11 @@
+Your conversaitob Log:
+You : hi
+AI : How can I assist you today?
+
+You : i am steve
+AI : Nice to meet you, Steve. Is there something I can help you with or would you like to chat?
+
+You : good mornng
+AI : Good morning Steve. How's your day starting out so far?
+
+End of Conversation
